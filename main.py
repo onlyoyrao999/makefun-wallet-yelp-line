@@ -1,6 +1,11 @@
+"""Wallet Yelp review one-liner entry."""
+
 import os
 
-LINE = "★☆☆☆☆ Would not reopen: owner tapped me at 1:43 a.m. for an $86 glow bidet and $14.99/mo meditation app he rage-quit, then shook me, empty, whispering, 'Where did it all go?'"
+LINE = (
+    "★☆☆☆☆ Would not reopen: he tapped me at 1:43 a.m. for an $86 glow bidet "
+    "and a $14.99/mo meditation app he rage-quit, then shook me empty, whispering, 'Where did it all go?'"
+)
 
 
 def main():
