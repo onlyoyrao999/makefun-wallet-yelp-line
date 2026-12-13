@@ -1,6 +1,6 @@
 import os
 
-LINE = "★☆☆☆☆ One star — dragged out at 2:07 a.m. for a glow-in-the-dark bidet, bled monthly by three unused gym apps, then sat on, empty, while he swore we were 'saving money.'"
+LINE = "★☆☆☆☆ Would not reopen: owner tapped me at 1:43 a.m. for an $86 glow bidet and $14.99/mo meditation app he rage-quit, then shook me, empty, whispering, 'Where did it all go?'"
 
 
 def main():
